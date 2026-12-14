@@ -24,5 +24,5 @@ I'm seeking **2027 New Grad Software Engineer and AI Engineer roles** across the
 ## Technologies
 
 
-Python · Java · SQL · Spring Boot · FastAPI · AWS
+Python · Java · TypeScript · SQL · Spring Boot · FastAPI · Next.js · AWS
 
